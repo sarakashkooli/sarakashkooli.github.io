@@ -18,3 +18,9 @@
 .editorial.motion-on .visual-genetics .visual-photo,.editorial.motion-on .visual-genetics svg,.editorial.motion-on .visual-genetics .visual-light{animation-delay:-6s}}
 @media(prefers-reduced-motion:reduce){.editorial .visual-frame *{animation:none!important;transition:none!important}.editorial .motion-controls{display:none!important}}
 @media(max-width:700px){.editorial .visual-frame{aspect-ratio:1.9}}
+
+/* Secondary motion is confined to illustrative SVGs, never quantitative figures. */
+.editorial .motion-controls{margin-top:22px;margin-bottom:12px}.editorial .motion-toggle{background:#edf5f2;color:#145b61;border-color:#a6c8c0}
+@keyframes micro-float{0%,100%{translate:0 0}50%{translate:2px -4px}}
+@keyframes research-pulse{0%,100%{opacity:.68}50%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){.editorial.motion-on:not(.photo-visuals) .visual-microbes svg g[fill="#98c5bd"]{animation:micro-float 5s ease-in-out infinite}.editorial.motion-on:not(.photo-visuals) .visual-genetics svg circle{animation:research-pulse 3.2s ease-in-out infinite}.editorial.motion-on:not(.photo-visuals) .visual-genetics svg circle:nth-child(3n){animation-delay:-1.6s}.editorial.motion-on:not(.photo-visuals) .visual-cohort svg path[stroke-dasharray]{animation:research-pulse 3s ease-in-out infinite}}
